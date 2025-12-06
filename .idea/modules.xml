@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../Array Prog/Array Prog.iml" filepath="$PROJECT_DIR$/../Array Prog/Array Prog.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Program.iml" filepath="$PROJECT_DIR$/Java Program.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Operator/Operator.iml" filepath="$PROJECT_DIR$/../Operator/Operator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../ifelse/ifelse.iml" filepath="$PROJECT_DIR$/../ifelse/ifelse.iml" />
+    </modules>
+  </component>
+</project>
